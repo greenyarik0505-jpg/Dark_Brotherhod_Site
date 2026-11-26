@@ -1,2 +1,7 @@
 # Игнорировать локальные конфигурации с секретными ключами
 config.js
+brawl_updater_config.json
+__pycache__/
+.vercel/
+
+.vercel

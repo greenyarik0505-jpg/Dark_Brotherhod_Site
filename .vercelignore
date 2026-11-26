@@ -1,0 +1,12 @@
+.git
+.gitignore
+.vercel
+__pycache__
+*.py
+*.exe
+*.pptx
+*.json
+AGENTS.md
+README.md
+CNAME
+import_members.js
